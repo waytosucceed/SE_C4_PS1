@@ -1,0 +1,231 @@
+{
+  "heading": "Prime Factors and Factor Tree",
+  "topics": [
+    {
+      "heading": "Prime Factors and Factor Tree",
+      "questions": [
+        {
+          "questionNo": 1,
+          "question": "Which of the following is a factor of 30?",
+          "options": [
+            { "text": "8" },
+            { "text": "9" },
+            { "text": "10" },
+            { "text": "11" }
+          ],
+          "answer": 2
+        },
+        {
+          "questionNo": 2,
+          "question": "Which of the following is NOT a factor of 42?",
+          "options": [
+            { "text": "6" },
+            { "text": "7" },
+            { "text": "8" },
+            { "text": "14" }
+          ],
+          "answer": 2
+        },
+        {
+          "questionNo": 3,
+          "question": "Which of the following numbers has the most factors?",
+          "options": [
+            { "text": "12" },
+            { "text": "13" },
+            { "text": "14" },
+            { "text": "15" }
+          ],
+          "answer": 0
+        },
+        {
+          "questionNo": 4,
+          "question": "Which of the following are the factors of 56?",
+          "options": [
+            { "text": "1, 2, 4, 7, 8, 14, 28, 56" },
+            { "text": "2, 4, 7, 8, 14, 28" },
+            { "text": "1, 2, 4, 8, 14, 28, 56" },
+            { "text": "1, 2, 4, 6, 7, 8, 14, 28, 56" }
+          ],
+          "answer": 0
+        },
+        {
+          "questionNo": 5,
+          "question": "Which of the following are the factors of 90?",
+          "options": [
+            { "text": "1, 2, 3, 5, 6, 9, 10, 15, 18, 30, 45, 90" },
+            { "text": "2, 3, 5, 6, 9, 10, 15, 18, 30, 45, 90" },
+            { "text": "1, 2, 3, 5, 6, 9, 10, 15, 45, 90" },
+            { "text": "1, 2, 3, 5, 6, 10, 15, 18, 45, 90" }
+          ],
+          "answer": 0
+        },
+        {
+          "questionNo": 6,
+          "question": "Value of A + B + C = __ ?<br><img width='50%' src='./assests/images/question/1.png'>",
+          "options": [
+            { "text": "30" },
+            { "text": "34" },
+            { "text": "44" },
+            { "text": "54" }
+          ],
+          "answer": 2
+        },
+        {
+          "questionNo": 7,
+          "question": "Value of B is __ ?<br><img width='50%' src='./assests/images/question/2.png'>",
+          "options": [
+            { "text": "23" },
+            { "text": "27" },
+            { "text": "33" },
+            { "text": "42" }
+          ],
+          "answer": 0
+        },
+        {
+          "questionNo": 8,
+          "question": "Which of the following is the prime Factorisation of 108, where the numbers are written using exponents?",
+          "options": [
+            { "text": "2 × 3<sup>2</sup> × 5" },
+            { "text": "2<sup>2</sup> × 3<sup>3</sup>" },
+            { "text": "2<sup>3</sup> × 3<sup>2</sup>" },
+            { "text": "2<sup>2</sup> × 3  × 37" }
+          ],
+          "answer": 1
+        },
+        {
+          "questionNo": 9,
+          "question": "Which of the following is the prime Factorisation of 240, where the numbers are written using exponents?",
+          "options": [
+            { "text": "2<sup>4</sup> × 3 × 5" },
+            { "text": "2<sup>2</sup> × 3<sup>2</sup> × 5<sup>2</sup>" },
+            { "text": "2<sup>2</sup> × 3 × 10" },
+            { "text": "2<sup>5</sup> × 3 × 5" }
+          ],
+          "answer": 0
+        },
+        {
+          "questionNo": 10,
+          "question": "Which of the following is NOT a common factor of 24 and 36?",
+          "options": [
+            { "text": "8" },
+            { "text": "12" },
+            { "text": "6" },
+            { "text": "None of the above" }
+          ],
+          "answer": 0
+        },
+        {
+    "questionNo": 11,
+    "question": "Which of the following is the prime factorisation of 60, where the numbers are written using exponents?",
+    "options": [
+      { "text": "2² × 3 × 5" },
+      { "text": "2³ × 3 × 5" },
+      { "text": "2² × 3² × 5" },
+      { "text": "2³ × 5²" }
+    ],
+    "answer": 0
+  },
+  {
+    "questionNo": 12,
+    "question": "The prime factors of a number are 2, 7, and 11. Which of the following could be the number?",
+    "options": [
+      { "text": "22" },
+      { "text": "77" },
+      { "text": "154" },
+      { "text": "121" }
+    ],
+    "answer": 2
+  },
+  {
+    "questionNo": 13,
+    "question": "The sum of the prime factors of a number is 10. The number is between 20 and 30. What is the number?",
+    "options": [
+      { "text": "21" },
+      { "text": "24" },
+      { "text": "25" },
+      { "text": "Both A and C" }
+    ],
+    "answer": 3
+  },
+  {
+    "questionNo": 14,
+    "question": "GCF of 56 and 84 is ___ ?",
+    "options": [
+      { "text": "14" },
+      { "text": "28" },
+      { "text": "42" },
+      { "text": "7" }
+    ],
+    "answer": 1
+  },
+  {
+    "questionNo": 15,
+    "question": "How many common (but distinct) prime factors do the numbers 56 and 84 have?",
+    "options": [
+      { "text": "0" },
+      { "text": "1" },
+      { "text": "2" },
+      { "text": "3" }
+    ],
+    "answer": 2
+  },
+  {
+    "questionNo": 16,
+    "question": "What are the values of a, b, c, and d?<br><img width='35%' src='./assests/images/question/3.png'>",
+    "options": [
+      { "text": "a = 40, b = 20, c = 10, d = 5" },
+      { "text": "a = 40, b = 20, c = 10, d = 4" },
+      { "text": "a = 48, b = 72, c = 18, d = 3" },
+      { "text": "a = 36, b = 18, c = 9, d = 3" }
+    ],
+    "answer": 2
+  },
+  {
+    "questionNo": 17,
+    "question": "What are the values of a, b, c, and d?<br><img width='35%' src='./assests/images/question/4.png'>",
+    "options": [
+      { "text": "a = 36, b = 18, c = 9, d = 3" },
+      { "text": "a = 40, b = 20, c = 10, d = 4" },
+      { "text": "a = 48, b = 24, c = 12, d = 6" },
+      { "text": "a = 40, b = 20, c = 10, d = 5" }
+    ],
+    "answer": 3
+  },
+  {
+    "questionNo": 18,
+    "question": "Find the HCF of 30, 45 and 75.",
+    "options": [
+      { "text": "5" },
+      { "text": "10" },
+      { "text": "15" },
+      { "text": "25" }
+    ],
+    "answer": 2
+  },
+  {
+    "questionNo": 19,
+    "question": "What is the HCF of 48, 64 and 80?",
+    "options": [
+      { "text": "4" },
+      { "text": "8" },
+      { "text": "12" },
+      { "text": "16" }
+    ],
+    "answer": 3
+  },
+  {
+    "questionNo": 20,
+    "question": "Find the HCF of 36, 54 and 90.",
+    "options": [
+      { "text": "6" },
+      { "text": "9" },
+      { "text": "12" },
+      { "text": "18" }
+    ],
+    "answer": 3
+  }
+      ]
+      
+    }
+  ]
+}
